@@ -19,7 +19,7 @@ Hi  I’m **Chris Josh** 👋
 ## Current Projects
 
 - 📁 **[Uplofile](https://uplofile.kristofajosh.dev/)** - Composable file upload library for React, accessible and easy to integrate.
-- 📁 **[FinnBud](https://finnbud.com/)** - WIP - From natural chat to structured ledger in seconds.
+- 📁 **[FinnBud](https://finnbud.com/)** - [In Store Review] From natural chat to structured ledger in seconds.
   
 [//]: # (- 📁 **[Rehook]&#40;https://rehook.kristofajosh.dev/&#41;** - webhook re-routing for dev environments)
 
